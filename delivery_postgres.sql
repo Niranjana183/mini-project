@@ -1,0 +1,40 @@
+CREATE TABLE "medicines" ("name" VARCHAR, "price" DOUBLE PRECISION, "stock" INTEGER);
+
+INSERT INTO "medicines" VALUES ('Allergy Relief', 1503.0, 57);
+INSERT INTO "medicines" VALUES ('Antacid', 584.5, 197);
+INSERT INTO "medicines" VALUES ('Atorvastatin', 2505.0, 40);
+INSERT INTO "medicines" VALUES ('Ibuprofen', 10.0, 99);
+INSERT INTO "medicines" VALUES ('Metformin', 2087.5, 50);
+INSERT INTO "medicines" VALUES ('Paracetamol', 835.0, 145);
+INSERT INTO "medicines" VALUES ('Vitamin C', 417.5, 180);
+INSERT INTO "medicines" VALUES ('Insulin', 130.0, 78);
+INSERT INTO "medicines" VALUES ('Cetirizine 10 mg', 14.0, 90);
+INSERT INTO "medicines" VALUES ('Gelusil MPS (200ml)', 95.0, 77);
+INSERT INTO "medicines" VALUES ('Chemotherapy Drug', 3000.0, 50);
+INSERT INTO "medicines" VALUES ('Atorvastatin(10mg)', 15.0, 99);
+INSERT INTO "medicines" VALUES ('Cough Syrup', 150.0, 99);
+INSERT INTO "medicines" VALUES ('Ibuprofen (200mg)', 10.0, 99);
+INSERT INTO "medicines" VALUES ('Metformin(500mg)', 12.0, 90);
+INSERT INTO "medicines" VALUES ('Paracetamol(500mg)', 15.0, 100);
+INSERT INTO "medicines" VALUES ('Vitamin C(500mg)', 15.0, 88);
+INSERT INTO "medicines" VALUES ('livogen', 100.0, 87);
+CREATE TABLE "users" ("username" VARCHAR, "password" VARCHAR, "address" VARCHAR);
+
+INSERT INTO "users" VALUES ('pp', '123456', 'yyy');
+INSERT INTO "users" VALUES ('ppp', '1234567', 'ppp');
+INSERT INTO "users" VALUES ('nn', '12345678', 'nnn');
+INSERT INTO "users" VALUES ('123', '1234567', '1234567');
+INSERT INTO "users" VALUES ('sreesh', '1234567', 'thrissur');
+INSERT INTO "users" VALUES ('s', '123456', 's');
+INSERT INTO "users" VALUES ('admin', 'admin123', 'Admin Panel');
+INSERT INTO "users" VALUES ('nira', '1234567', 'kodannur');
+INSERT INTO "users" VALUES ('riyas', '12345678', 'veginissery');
+CREATE TABLE "orders" ("order_id" VARCHAR, "username" VARCHAR, "items" VARCHAR, "prescription" VARCHAR, "status" VARCHAR, "delivery_time" VARCHAR);
+
+INSERT INTO "orders" VALUES ('ced74f2b', 'ppp', '{''Paracetamol'': 2}', 'dr', 'Shipped', '2025-08-27 18:00:00');
+INSERT INTO "orders" VALUES ('ffbb88a2', 'ppp', '{''livogen'': 1}', 'doe', 'Shipped', '2025-08-27 18:00:00');
+INSERT INTO "orders" VALUES ('eeb8faa3', 's', '{''Allergy Relief'': 1, ''Antacid'': 1, ''Paracetamol'': 1, ''livogen'': 1}', 'sreesh', 'Processing', '2025-09-22 18:00:00');
+INSERT INTO "orders" VALUES ('0429d4e5', 's', '{''Allergy Relief'': 1, ''Antacid'': 1, ''Paracetamol'': 1, ''livogen'': 1}', 'sreesg', 'Processing', '2025-09-22 18:00:00');
+INSERT INTO "orders" VALUES ('a9fc0e7e', 's', '{''Allergy Relief'': 1, ''Antacid'': 1}', 'sreesh', 'Processing', '2025-09-25 18:00:00');
+INSERT INTO "orders" VALUES ('f754f4ee', 'riyas', '{''Paracetamol'': 1, ''livogen'': 1}', 'niranjana', 'Shipped', '2025-09-29 18:00:00');
+CREATE TABLE "cart" ("medicine" VARCHAR, "quantity" INTEGER);
